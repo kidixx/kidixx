@@ -23,7 +23,11 @@ ALX Africa Software Engineering graduate who loves building useful things with A
 
 ## Badges
 
-<!-- Add your ALX certificate, hackathon or course badges here as images -->
+## Badges
+
+<p align="center">
+  <img src="17-short-specializations-certificate-prince-imo.png" width="400" alt="ALX certificate" />
+</p>
 
 ## My GitHub Stats
 
