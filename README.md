@@ -19,7 +19,7 @@ ALX Africa Software Engineering graduate who loves building useful things with A
 
 ## Education
 
-🎓 Graduate, ALX Africa Software Engineering
+🎓 Graduate, ALX Software Engineering
 
 ## Badges
 
