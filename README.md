@@ -9,7 +9,7 @@ ALX Africa Software Engineering graduate who loves building useful things with A
 - 🔐 Building a middleware security layer against prompt injection in LLM apps
 - 🚀 Currently working on an AI-powered study app
 - 🤝 Open to collaborating on interesting projects
-- 🌱 Learning [something you're learning]
+- 🌱 Learning still i die
 
 ## Skills
 
