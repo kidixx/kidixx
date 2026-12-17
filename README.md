@@ -3,11 +3,11 @@
 
 ---
 
-ALX Africa Software Engineering graduate who loves building useful things with AI. I focus on web apps, Python, and keeping LLM apps secure.
+ALX Africa Software Engineering graduate who loves building useful things with integration of  AI. I focus on web apps, Python, and keeping LLM apps secure.
 
 - ✉️ Contact me at [imop087@gmail.com](mailto:your-email@gmail.com)
 - 🔐 Building a middleware security layer against prompt injection in LLM apps
-- 🚀 Currently working on an AI-powered study app
+- 🚀 Currently working on the necessity of my life
 - 🤝 Open to collaborating on interesting projects
 - 🌱 Learning still i die
 
@@ -21,7 +21,6 @@ ALX Africa Software Engineering graduate who loves building useful things with A
 
 🎓 Graduate, ALX Software Engineering
 
-## Badges
 
 ## Badges
 
